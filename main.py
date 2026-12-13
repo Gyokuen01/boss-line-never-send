@@ -1,9 +1,17 @@
+"""One line to your boss you'd never send.
+
+The moment: a Friday 6:04pm "quick question" that ate the whole
+weekend, then got credited to the boss's nephew on Monday.
+Gate: /output/entry.txt, UTF-8, 1-200 characters.
+"""
+
 import os
 
 LINE = (
     "Your 'quick question' at 6:04pm Friday took my weekend, my sleep, "
     "and somehow still got credited to your nephew on Monday."
 )
+assert 1 <= len(LINE) <= 200
 
 
 def write_entry(path):
